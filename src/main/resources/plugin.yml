@@ -1,0 +1,14 @@
+name: BlissRandomizer
+version: 1.0.0
+main: com.mythborne.randomizer.BlissRandomizerPlugin
+api-version: '1.21'
+softdepend: [BlissSMP]
+commands:
+  blissrandomizer:
+    description: Give a Bliss Randomizer
+    usage: /blissrandomizer give <player> [amount]
+    aliases: [brand]
+    permission: blissrandomizer.give
+permissions:
+  blissrandomizer.give:
+    default: op

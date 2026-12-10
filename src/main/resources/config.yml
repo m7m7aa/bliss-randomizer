@@ -1,0 +1,4 @@
+bliss-randomizer:
+  # Command run from the console when a Randomizer is used. %player% = the user.
+  # blisssmp: prefix avoids a clash with vanilla's /random.
+  command: "blisssmp:random %player%"
